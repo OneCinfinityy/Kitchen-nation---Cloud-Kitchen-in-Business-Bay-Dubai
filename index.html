@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kitchen nation | Modern Cloud Kitchen & Catering in Business Bay, Dubai</title>
+  <meta name="description" content="Kitchen nation at 402 Bayswater St - Business Bay - Dubai - United Arab Emirates. Multi-cuisine meal drops, office & corporate catering, and rapid Business Bay delivery." />
+  <meta name="keywords" content="Kitchen nation, Cloud Kitchen Dubai, Business Bay Food Delivery, Corporate Catering Business Bay, 402 Bayswater St Dubai" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="Kitchen nation | Business Bay Cloud Kitchen, Dubai" />
+  <meta property="og:description" content="Multi-cuisine meal drops, office & event orders, and fast delivery from 402 Bayswater St - Business Bay - Dubai." />
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:locale" content="en_AE" />
+
+  <!-- Local SEO JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "name": "Kitchen nation",
+    "description": "Modern multi-cuisine cloud kitchen offering daily meal drops, office & event orders, and fast delivery across Business Bay, Dubai.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "402 Bayswater St",
+      "addressLocality": "Business Bay",
+      "addressRegion": "Dubai",
+      "addressCountry": "AE"
+    },
+    "areaServed": "Business Bay, Dubai, United Arab Emirates",
+    "servesCuisine": ["International", "Mediterranean", "Asian Fusion", "Artisan Grill"],
+    "priceRange": "$$"
+  }
+  </script>
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#070B14',
+              900: '#0D1322',
+              800: '#151E33',
+              700: '#1E2A47',
+            },
+            copper: {
+              400: '#F59E0B',
+              500: '#D97706',
+              600: '#B45309',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom 3D Perspective & Depth Layering */
+    .perspective-stage {
+      perspective: 1200px;
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+      will-change: transform;
+    }
+
+    .tilt-card-inner {
+      transform: translateZ(26px);
+    }
+
+    .tilt-badge {
+      transform: translateZ(44px);
+    }
+
+    /* Ambient Glowing Orbs */
+    .ambient-glow {
+      background: radial-gradient(circle at 50% 50%, rgba(245, 158, 11, 0.16), rgba(13, 19, 34, 0) 70%);
+    }
+
+    /* Glassmorphic Panel */
+    .glass-panel {
+      background: rgba(21, 30, 51, 0.65);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-navy-950 text-slate-100 font-sans antialiased selection:bg-amber-500 selection:text-navy-950 overflow-x-hidden">
+
+  <!-- Background Ambient Depth -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-40 -right-32 w-[540px] h-[540px] rounded-full ambient-glow"></div>
+    <div class="absolute top-1/2 -left-40 w-[480px] h-[480px] rounded-full ambient-glow opacity-75"></div>
+  </div>
+
+  <!-- 1. Top Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-navy-950/85 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-3.5">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 via-amber-500 to-orange-700 flex items-center justify-center shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-navy-950" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3M4.93 4.93l2.12 2.12m9.9 9.9l2.12 2.12M3 12h3m12 0h3M4.93 19.07l2.12-2.12m9.9-9.9l2.12-2.12" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-lg sm:text-xl font-extrabold tracking-tight text-white">Kitchen nation</span>
+            <span class="block text-[11px] font-medium uppercase tracking-widest text-amber-400">Business Bay • Dubai</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300" aria-label="Main Navigation">
+          <a href="#signature-kitchens" class="hover:text-amber-400 transition-colors">Signature Kitchens</a>
+          <a href="#business-bay-delivery" class="hover:text-amber-400 transition-colors">Business Bay Delivery</a>
+          <a href="#catering-bulk" class="hover:text-amber-400 transition-colors">Catering &amp; Bulk</a>
+          <a href="#contact" class="hover:text-amber-400 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Primary Header CTA + Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <a href="#signature-kitchens" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-amber-600 text-navy-950 font-bold text-sm shadow-lg shadow-amber-500/25 hover:brightness-110 active:scale-[0.99] transition-all">
+            <span>Explore Kitchens</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="md:hidden p-2.5 rounded-xl bg-navy-800/90 border border-white/10 text-slate-200 hover:text-amber-400 transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-white/10 space-y-2">
+        <a href="#signature-kitchens" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-navy-800 hover:text-amber-400">Signature Kitchens</a>
+        <a href="#business-bay-delivery" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-navy-800 hover:text-amber-400">Business Bay Delivery</a>
+        <a href="#catering-bulk" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-navy-800 hover:text-amber-400">Catering &amp; Bulk</a>
+        <a href="#contact" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-navy-800 hover:text-amber-400">Contact</a>
+        <a href="#signature-kitchens" class="block text-center mt-2 px-4 py-3 rounded-xl bg-gradient-to-r from-amber-400 to-amber-600 text-navy-950 font-bold text-sm">
+          Explore Kitchens
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+    <!-- 2. Hero Section with 3D-Layered Culinary Showcase Card -->
+    <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          
+          <!-- Left Hero Copy -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-panel text-xs sm:text-sm font-semibold text-amber-300">
+              <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+              <span>402 Bayswater St • Business Bay • Dubai, UAE</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1]">
+              Chef-Driven <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-500 to-orange-500">Cloud Kitchens</span> Built for Business Bay.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+              From daily multi-cuisine meal drops to executive boardroom spreads, <strong class="text-white font-semibold">Kitchen nation</strong> crafts fresh, high-speed culinary experiences straight from our Bayswater Street hub in the heart of Dubai.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+              <a href="#contact" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-amber-400 to-amber-600 text-navy-950 font-bold text-base shadow-xl shadow-amber-500/25 hover:brightness-110 active:scale-[0.99] transition-all">
+                <span>Place Order or Group Inquiry</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a href="#signature-kitchens" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl glass-panel text-white font-semibold text-base hover:border-amber-400/50 transition-all">
+                <span>View Culinary Concepts</span>
+              </a>
+            </div>
+
+            <!-- Quick Operational Metrics -->
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-xl">
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-white">25 Min</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Avg. Business Bay Dispatch</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-amber-400">6+ Concepts</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Curated Under One Roof</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-white">10–250+</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Office &amp; Event Pax</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 3D-Layered Culinary Showcase Card -->
+          <div class="lg:col-span-5 perspective-stage reveal">
+            <div class="tilt-card relative rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 border border-white/15 shadow-2xl shadow-black/60">
+              
+              <!-- Floating Top 3D Badge -->
+              <div class="tilt-badge flex items-center justify-between gap-3 mb-6">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-bold uppercase tracking-wider">
+                  Live Kitchen Hub • Bayswater St
+                </span>
+                <span class="px-3 py-1 rounded-lg bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-semibold">
+                  Open Now
+                </span>
+              </div>
+
+              <!-- Crisp Light Surface Culinary Card Layer -->
+              <div class="tilt-card-inner rounded-2xl bg-slate-50 text-navy-950 p-5 sm:p-6 shadow-xl">
+                <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-4">
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-600">Chef's Daily Drop</p>
+                    <h2 class="text-xl font-extrabold text-navy-950 mt-0.5">Executive Mezze &amp; Flame Grill Box</h2>
+                  </div>
+                  <div class="w-12 h-12 rounded-2xl bg-navy-900 text-amber-400 flex items-center justify-center shrink-0 shadow-md">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z" />
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- Sample Kitchen Lineup inside Card -->
+                <div class="space-y-3 my-4">
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200/80 shadow-sm">
+                    <div>
+                      <p class="text-sm font-bold text-navy-950">Saffron &amp; Ember Grill</p>
+                      <p class="text-xs text-slate-500">Charcoal skewers, herb rice &amp; smoked dips</p>
+                    </div>
+                    <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800">Hot Prep</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200/80 shadow-sm">
+                    <div>
+                      <p class="text-sm font-bold text-navy-950">Tokyo Bowl Lab</p>
+                      <p class="text-xs text-slate-500">Teriyaki salmon, edamame &amp; sesame crunch</p>
+                    </div>
+                    <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-slate-100 text-navy-800">Fresh</span>
+                  </div>
+
+                  <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200/80 shadow-sm">
+                    <div>
+                      <p class="text-sm font-bold text-navy-950">Bayswater Artisan Bakery</p>
+                      <p class="text-xs text-slate-500">Sourdough flatbreads &amp; corporate coffee boxes</p>
+                    </div>
+                    <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800">Bulk Ready</span>
+                  </div>
+                </div>
+
+                <div class="pt-2 flex items-center justify-between text-xs font-semibold text-slate-600">
+                  <span>Dispatch: 402 Bayswater St</span>
+                  <a href="#contact" class="text-amber-700 hover:text-amber-800 font-bold underline underline-offset-4">Request Menu &rarr;</a>
+                </div>
+              </div>
+
+              <!-- Bottom Depth Accent Bar -->
+              <div class="mt-5 flex items-center justify-between text-xs text-slate-400 px-1">
+                <span>Thermal-Sealed Eco Packaging</span>
+                <span class="text-amber-400 font-semibold">Dubai Municipality Certified</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Signature Kitchens & Offerings Grid -->
+    <section id="signature-kitchens" class="py-16 sm:py-24 border-t border-white/10 bg-navy-900/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-14 reveal">
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-400">What We Serve</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+            Three Core Culinary Engines in Business Bay
+          </h2>
+          <p class="text-slate-300 mt-3 text-base sm:text-lg">
+            Engineered for speed, consistency, and bold flavor—whether you are ordering a solo desk lunch or fueling an entire floor in Dubai.
+          </p>
+        </div>
+
+        <!-- 3D Tilt Offerings Grid (Crisp Light Surface Cards on Dark Navy Stage) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 perspective-stage">
+          
+          <!-- Offering 1: Multi-Cuisine Meal Drops -->
+          <article class="tilt-card reveal rounded-3xl bg-slate-50 text-navy-950 p-7 sm:p-8 shadow-2xl border border-white/40 flex flex-col justify-between">
+            <div class="tilt-card-inner">
+              <div class="w-14 h-14 rounded-2xl bg-navy-900 text-amber-400 flex items-center justify-center shadow-lg mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                </svg>
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Daily Menus</span>
+              <h3 class="text-2xl font-extrabold text-navy-950 mt-1">Multi-Cuisine Meal Drops</h3>
+              <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                Rotating daily lunch and dinner drops spanning Levantine grills, Asian power bowls, artisan pastas, and wholesome keto-friendly plates cooked to order.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-700">
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                  <span>Freshly prepped every morning at 402 Bayswater St</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                  <span>Mix-and-match dishes across 6+ kitchen brands</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-slate-200">
+              <a href="#contact" class="inline-flex items-center gap-2 text-sm font-bold text-navy-950 hover:text-amber-600 transition-colors">
+                <span>Order Daily Meal Drop</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Offering 2: Office & Event Orders -->
+          <article id="catering-bulk" class="tilt-card reveal rounded-3xl bg-slate-50 text-navy-950 p-7 sm:p-8 shadow-2xl border-2 border-amber-400 flex flex-col justify-between relative">
+            <div class="tilt-badge absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gradient-to-r from-amber-400 to-amber-600 text-navy-950 text-xs font-extrabold uppercase tracking-wider shadow-md">
+              Most Popular
+            </div>
+            <div class="tilt-card-inner">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 text-navy-950 flex items-center justify-center shadow-lg mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Corporate &amp; Groups</span>
+              <h3 class="text-2xl font-extrabold text-navy-950 mt-1">Office &amp; Event Orders</h3>
+              <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                Effortless catering trays, individual labeled executive boxes, and custom buffet packages tailored for Business Bay offices, workshops, and private gatherings.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-700">
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                  <span>Custom dietary labeling (Vegan, Halal, Gluten-Free)</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                  <span>Dedicated account coordinator for recurring lunches</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-slate-200">
+              <a href="#contact" class="inline-flex items-center gap-2 text-sm font-bold text-amber-700 hover:text-amber-800 transition-colors">
+                <span>Plan Corporate Catering</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Offering 3: Fast Delivery & Prep -->
+          <article class="tilt-card reveal rounded-3xl bg-slate-50 text-navy-950 p-7 sm:p-8 shadow-2xl border border-white/40 flex flex-col justify-between">
+            <div class="tilt-card-inner">
+              <div class="w-14 h-14 rounded-2xl bg-navy-900 text-amber-400 flex items-center justify-center shadow-lg mb-6">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Hyper-Local Logistics</span>
+              <h3 class="text-2xl font-extrabold text-navy-950 mt-1">Fast Delivery &amp; Prep</h3>
+              <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                Strategically positioned at 402 Bayswater St to reach Business Bay towers, Downtown Dubai, and DIFC in record time with heat-locked insulated packaging.
+              </p>
+              <ul class="mt-5 space-y-2.5 text-sm font-medium text-slate-700">
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                  <span>Direct tower drop-off &amp; scheduled time slots</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                  <span>Tamper-evident seals &amp; crisp presentation</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-slate-200">
+              <a href="#business-bay-delivery" class="inline-flex items-center gap-2 text-sm font-bold text-navy-950 hover:text-amber-600 transition-colors">
+                <span>Check Delivery Zones</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Operational Strengths in Business Bay, Dubai -->
+    <section id="business-bay-delivery" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl glass-panel p-8 sm:p-12 lg:p-14 relative overflow-hidden reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            
+            <div class="lg:col-span-6 space-y-5">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-bold uppercase tracking-wider">
+                Business Bay Advantage
+              </span>
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+                Built for Dubai's Fastest-Moving Commercial District
+              </h2>
+              <p class="text-slate-300 text-base leading-relaxed">
+                Operating directly out of <strong class="text-white">402 Bayswater St - Business Bay - Dubai</strong> gives <strong class="text-white">Kitchen nation</strong> unmatched proximity to commercial towers, creative studios, and residential residences along the Dubai Water Canal.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="p-4 rounded-2xl bg-navy-950/70 border border-white/10">
+                  <p class="text-amber-400 font-bold text-sm">Prime Canal-Side Hub</p>
+                  <p class="text-xs text-slate-300 mt-1">Immediate access to Al Khail Rd, Sheikh Zayed Rd, and Business Bay Metro corridors.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-navy-950/70 border border-white/10">
+                  <p class="text-amber-400 font-bold text-sm">Smart Prep Line</p>
+                  <p class="text-xs text-slate-300 mt-1">Synchronized kitchen stations ensure multi-cuisine orders leave together hot and fresh.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-navy-950/70 border border-white/10">
+                  <p class="text-amber-400 font-bold text-sm">Strict Hygiene Standards</p>
+                  <p class="text-xs text-slate-300 mt-1">Full HACCP compliance, daily quality audits, and temperature-monitored dispatch.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-navy-950/70 border border-white/10">
+                  <p class="text-amber-400 font-bold text-sm">Flexible Subscriptions</p>
+                  <p class="text-xs text-slate-300 mt-1">Weekly office meal plans and effortless single-invoice corporate billing.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Coverage & Dispatch Visual Panel -->
+            <div class="lg:col-span-6">
+              <div class="rounded-2xl bg-navy-950/90 border border-white/10 p-6 sm:p-8 space-y-6">
+                <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                  <div>
+                    <h3 class="text-lg font-bold text-white">Active Dispatch Zones</h3>
+                    <p class="text-xs text-slate-400">From 402 Bayswater St, Business Bay</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold">7 Days / Week</span>
+                </div>
+
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between text-sm font-semibold mb-1.5">
+                      <span class="text-white">Business Bay Towers &amp; Canal</span>
+                      <span class="text-amber-400">15 – 25 mins</span>
+                    </div>
+                    <div class="w-full h-2.5 rounded-full bg-navy-800 overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-amber-400 to-amber-600 rounded-full" style="width: 95%;"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between text-sm font-semibold mb-1.5">
+                      <span class="text-white">Downtown Dubai &amp; Burj Khalifa District</span>
+                      <span class="text-amber-400">20 – 30 mins</span>
+                    </div>
+                    <div class="w-full h-2.5 rounded-full bg-navy-800 overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-amber-400 to-amber-600 rounded-full" style="width: 86%;"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between text-sm font-semibold mb-1.5">
+                      <span class="text-white">DIFC &amp; Trade Centre</span>
+                      <span class="text-amber-400">25 – 35 mins</span>
+                    </div>
+                    <div class="w-full h-2.5 rounded-full bg-navy-800 overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-amber-400 to-amber-600 rounded-full" style="width: 78%;"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between text-sm font-semibold mb-1.5">
+                      <span class="text-white">Al Quoz &amp; Design District (d3)</span>
+                      <span class="text-amber-400">25 – 35 mins</span>
+                    </div>
+                    <div class="w-full h-2.5 rounded-full bg-navy-800 overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-amber-400 to-amber-600 rounded-full" style="width: 75%;"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-400/25 flex items-center justify-between gap-4">
+                  <p class="text-xs sm:text-sm text-slate-200">
+                    Need scheduled lunch delivery for your office team?
+                  </p>
+                  <a href="#contact" class="shrink-0 px-4 py-2 rounded-xl bg-amber-500 text-navy-950 font-bold text-xs hover:bg-amber-400 transition-colors">
+                    Book Slot
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Order / Inquiry Form Section -->
+    <section id="contact" class="py-16 sm:py-24 border-t border-white/10 bg-navy-900/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Left Contact & Hub Info -->
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Direct Kitchen Desk</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
+              Order Meal Drops or Request Catering
+            </h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              Send your daily order preference, corporate lunch headcount, or event inquiry directly to our Business Bay kitchen team. We respond promptly with menu options and delivery timing.
+            </p>
+
+            <div class="space-y-4 pt-2">
+              <div class="flex items-start gap-4 p-4 rounded-2xl glass-panel">
+                <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 text-amber-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-sm font-bold text-white">Cloud Kitchen Location</h3>
+                  <p class="text-sm text-slate-300 mt-0.5">402 Bayswater St - Business Bay - Dubai - United Arab Emirates</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-4 rounded-2xl glass-panel">
+                <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 text-amber-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-sm font-bold text-white">Kitchen Operating Hours</h3>
+                  <p class="text-sm text-slate-300 mt-0.5">Daily: 10:00 AM – 11:30 PM (Early corporate prep available)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Interactive Form Card (Crisp Light Surface) -->
+          <div class="lg:col-span-7 reveal">
+            <div class="rounded-3xl bg-slate-50 text-navy-950 p-6 sm:p-10 shadow-2xl border border-white">
+              
+              <!-- Form View -->
+              <form id="inquiry-form" class="space-y-5" novalidate>
+                <div class="border-b border-slate-200 pb-4">
+                  <h3 class="text-2xl font-extrabold text-navy-950">Start Your Order or Inquiry</h3>
+                  <p class="text-sm text-slate-500 mt-1">Fill in your details below and our Business Bay coordinator will confirm right away.</p>
+                </div>
+
+                <!-- Order Type Selector Pills -->
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Select Service Type</label>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="service-type-group">
+                    <button type="button" data-service="Daily Meal Drop" class="service-pill px-4 py-3 rounded-xl text-xs font-bold border-2 border-amber-500 bg-amber-50 text-navy-950 transition-all">
+                      Daily Meal Drop
+                    </button>
+                    <button type="button" data-service="Office & Corporate Catering" class="service-pill px-4 py-3 rounded-xl text-xs font-bold border border-slate-300 bg-white text-slate-700 hover:border-amber-400 transition-all">
+                      Office &amp; Catering
+                    </button>
+                    <button type="button" data-service="Event / Bulk Order" class="service-pill px-4 py-3 rounded-xl text-xs font-bold border border-slate-300 bg-white text-slate-700 hover:border-amber-400 transition-all">
+                      Event / Bulk Order
+                    </button>
+                  </div>
+                  <input type="hidden" id="selected-service" name="service" value="Daily Meal Drop" />
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="full-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                    <input type="text" id="full-name" name="fullName" required placeholder="e.g. Tariq Al Mansoori" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-navy-950 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500" />
+                  </div>
+                  <div>
+                    <label for="phone-number" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Phone / WhatsApp *</label>
+                    <input type="tel" id="phone-number" name="phoneNumber" required placeholder="e.g. +971 50 123 4567" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-navy-950 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="delivery-area" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Tower / Delivery Area</label>
+                    <input type="text" id="delivery-area" name="deliveryArea" placeholder="e.g. Bayswater Tower, Business Bay" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-navy-950 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500" />
+                  </div>
+                  <div>
+                    <label for="guest-count" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Estimated Meals / Guests</label>
+                    <select id="guest-count" name="guestCount" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-navy-950 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+                      <option value="1-5 Meals">1 – 5 Meals (Individual / Small Team)</option>
+                      <option value="6-20 Meals">6 – 20 Meals (Office Lunch)</option>
+                      <option value="21-50 Meals">21 – 50 Meals (Department / Workshop)</option>
+                      <option value="50+ Meals">50+ Meals (Large Corporate Event)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="order-notes" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Cuisine Preferences &amp; Timing Notes</label>
+                  <textarea id="order-notes" name="orderNotes" rows="3" placeholder="Tell us your preferred cuisines, delivery time, or dietary requirements..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-navy-950 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500"></textarea>
+                </div>
+
+                <!-- Inline Validation Feedback -->
+                <p id="form-error" class="hidden text-xs font-semibold text-red-600 bg-red-50 border border-red-200 px-4 py-2.5 rounded-xl">
+                  Please enter your name and phone/WhatsApp number so our kitchen desk can reach you.
+                </p>
+
+                <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-navy-950 font-extrabold text-base shadow-lg shadow-amber-500/25 transition-all active:scale-[0.99]">
+                  Submit Order / Inquiry to Kitchen nation
+                </button>
+              </form>
+
+              <!-- Confirmation State -->
+              <div id="confirmation-state" class="hidden py-8 text-center space-y-5">
+                <div class="w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto shadow-sm">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div class="space-y-2">
+                  <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider">
+                    Request Logged • Business Bay Hub
+                  </span>
+                  <h3 class="text-2xl font-extrabold text-navy-950">Thank You, <span id="confirm-name">Guest</span>!</h3>
+                  <p class="text-slate-600 text-sm sm:text-base max-w-md mx-auto">
+                    Your <strong id="confirm-service" class="text-navy-950">Daily Meal Drop</strong> request has been received by <strong class="text-navy-950">Kitchen nation</strong> at 402 Bayswater St. Our team will reach out shortly with menu options and confirmation.
+                  </p>
+                </div>
+                <div class="pt-2">
+                  <button id="reset-form-btn" type="button" class="px-6 py-3 rounded-xl bg-navy-900 text-white text-sm font-bold hover:bg-navy-800 transition-colors">
+                    Send Another Inquiry
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="border-t border-white/10 bg-navy-950 pt-12 pb-8 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-white/10">
+        <div>
+          <span class="text-xl font-extrabold text-white tracking-tight">Kitchen nation</span>
+          <p class="text-sm text-slate-400 mt-1.5">
+            402 Bayswater St - Business Bay - Dubai - United Arab Emirates
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-6 text-sm text-slate-300">
+          <a href="#signature-kitchens" class="hover:text-amber-400 transition-colors">Signature Kitchens</a>
+          <a href="#business-bay-delivery" class="hover:text-amber-400 transition-colors">Business Bay Delivery</a>
+          <a href="#catering-bulk" class="hover:text-amber-400 transition-colors">Catering &amp; Bulk</a>
+          <a href="#contact" class="hover:text-amber-400 transition-colors">Contact</a>
+        </div>
+      </div>
+
+      <!-- Bottom line containing ONLY Designed by OneC Infinity -->
+      <div class="pt-6 text-center text-xs font-medium text-slate-400">
+        Designed by OneC Infinity
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts: Mobile Menu, 3D Card Tilt, Scroll Reveal, and Form Confirmation -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // 2. Subtle 3D Perspective Tilt on Hover (Desktop / Pointer devices)
+      const tiltCards = document.querySelectorAll('.tilt-card');
+      tiltCards.forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+          const rotateX = ((y - centerY) / centerY) * -5;
+          const rotateY = ((x - centerX) / centerX) * 5;
+          card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+        });
+
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
+        });
+      });
+
+      // 3. Smooth Scroll Reveal Observer
+      const revealEls = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealEls.forEach(el => observer.observe(el));
+
+      // 4. Service Type Pill Selector
+      const servicePills = document.querySelectorAll('.service-pill');
+      const selectedServiceInput = document.getElementById('selected-service');
+      servicePills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          servicePills.forEach(btn => {
+            btn.classList.remove('border-2', 'border-amber-500', 'bg-amber-50', 'text-navy-950');
+            btn.classList.add('border', 'border-slate-300', 'bg-white', 'text-slate-700');
+          });
+          pill.classList.remove('border', 'border-slate-300', 'bg-white', 'text-slate-700');
+          pill.classList.add('border-2', 'border-amber-500', 'bg-amber-50', 'text-navy-950');
+          if (selectedServiceInput) {
+            selectedServiceInput.value = pill.getAttribute('data-service') || 'Daily Meal Drop';
+          }
+        });
+      });
+
+      // 5. Interactive Order / Inquiry Form Submission with Confirmation State
+      const inquiryForm = document.getElementById('inquiry-form');
+      const confirmationState = document.getElementById('confirmation-state');
+      const formError = document.getElementById('form-error');
+      const confirmName = document.getElementById('confirm-name');
+      const confirmService = document.getElementById('confirm-service');
+      const resetFormBtn = document.getElementById('reset-form-btn');
+
+      if (inquiryForm && confirmationState) {
+        inquiryForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const nameVal = document.getElementById('full-name').value.trim();
+          const phoneVal = document.getElementById('phone-number').value.trim();
+          const serviceVal = selectedServiceInput ? selectedServiceInput.value : 'Daily Meal Drop';
+
+          if (!nameVal || !phoneVal) {
+            formError.classList.remove('hidden');
+            return;
+          }
+
+          formError.classList.add('hidden');
+          confirmName.textContent = nameVal;
+          confirmService.textContent = serviceVal;
+
+          inquiryForm.classList.add('hidden');
+          confirmationState.classList.remove('hidden');
+        });
+      }
+
+      if (resetFormBtn && inquiryForm && confirmationState) {
+        resetFormBtn.addEventListener('click', () => {
+          inquiryForm.reset();
+          confirmationState.classList.add('hidden');
+          inquiryForm.classList.remove('hidden');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
